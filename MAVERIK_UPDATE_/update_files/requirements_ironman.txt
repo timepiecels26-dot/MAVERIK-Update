@@ -1,0 +1,6 @@
+# Additional requirements for MAVERIK Iron Man-level update
+# Keep existing requirements.txt and server/requirements_server.txt.
+python-multipart>=0.0.9
+openai>=1.90.0
+requests>=2.32.3
+python-dotenv>=1.0.1

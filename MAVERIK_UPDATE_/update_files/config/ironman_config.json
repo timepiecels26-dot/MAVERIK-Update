@@ -1,0 +1,52 @@
+{
+  "version": "3.0.0-ironman",
+  "system_name": "MAVERIK",
+  "meaning": "Mission-Aligned Virtual Executive for Research, Insight, and Kingdom Stewardship",
+  "default_timezone": "America/New_York",
+  "home_assistant": {
+    "enabled": false,
+    "base_url": "http://homeassistant.local:8123",
+    "token_env": "HOME_ASSISTANT_TOKEN",
+    "request_timeout_seconds": 15
+  },
+  "calendar": {
+    "provider": "local_first",
+    "google_calendar_enabled": false,
+    "google_calendar_id": "primary",
+    "google_credentials_file": "config/google_credentials.json",
+    "google_token_file": "config/google_token.json"
+  },
+  "voice": {
+    "enabled": true,
+    "wake_words": ["MAVERIK", "Hey MAVERIK"],
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "tts_model": "gpt-4o-mini-tts",
+    "realtime_model": "gpt-realtime-2",
+    "voice_name": "verse"
+  },
+  "model_router": {
+    "fast_model": "gpt-4o-mini",
+    "reasoning_model": "gpt-5.5",
+    "voice_model": "gpt-realtime-2",
+    "market_model": "gpt-4o-mini",
+    "fallback_model": "gpt-4o-mini"
+  },
+  "features": {
+    "smart_home_control": true,
+    "calendar_appointments": true,
+    "market_sentiment": true,
+    "business_reasoning": true,
+    "christian_values_review": true,
+    "team_task_reminders": true,
+    "ai_trading_bot_gateway": true,
+    "voice_commands": true,
+    "audit_logs": true
+  },
+  "safety": {
+    "trading_bot_default_mode": "paper_or_human_approval_only",
+    "require_admin_for_device_actions": true,
+    "require_admin_for_scene_actions": true,
+    "require_access_policy_for_maverik": true,
+    "require_access_policy_for_ai_trading_bot": true
+  }
+}

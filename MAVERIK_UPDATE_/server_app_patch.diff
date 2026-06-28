@@ -1,0 +1,17 @@
+--- /mnt/data/MAVERIK_current/MAVERIK/server/server_app.py	2026-06-27 19:41:50.000000000 +0000
++++ /mnt/data/MAVERIK_patched_test/server/server_app.py	2026-06-28 20:27:32.290333410 +0000
+@@ -60,6 +60,14 @@
+ scheduler = BackgroundScheduler(timezone="UTC")
+ 
+ 
++# MAVERIK Iron Man-level routes are loaded as an additive update.
++try:
++    from .ironman_routes import router as ironman_router
++    app.include_router(ironman_router)
++except Exception as exc:  # pragma: no cover - keeps old server alive if optional deps/config are missing
++    print(f"MAVERIK Iron Man router did not load: {exc}")
++
++
+ class MemberCreate(BaseModel):
+     email: Optional[str] = None
+     display_name: str = "Member"

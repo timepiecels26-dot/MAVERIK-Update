@@ -1,0 +1,46 @@
+{
+  "policy_name": "MAVERIK Role Access Policy",
+  "version": "3.0.0-ironman",
+  "notes": "MAVERIK assistant access is restricted to partners and approved TPL team members. The AI trading bot is only available from Lifetime Plus through Partnership memberships plus approved internal roles.",
+  "partner_membership_pre_recession_value_usd": 2000,
+  "maverik_assistant_allowed_roles": [
+    "Founder",
+    "Owner",
+    "Admin",
+    "TPL Partner",
+    "Partner",
+    "Partnership",
+    "TPL Team",
+    "Team",
+    "Employee",
+    "Analyst",
+    "Moderator",
+    "Approved Team"
+  ],
+  "ai_trading_bot_allowed_roles": [
+    "Founder",
+    "Owner",
+    "Admin",
+    "Lifetime Plus",
+    "Lifetime+",
+    "TPL Partner",
+    "Partner",
+    "Partnership",
+    "Approved Team"
+  ],
+  "standard_member_denied_features": [
+    "MAVERIK Assistant",
+    "AI Trading Bot",
+    "Partner Business Sections",
+    "Internal Team Commands"
+  ],
+  "lifetime_member_denied_features_by_default": [
+    "MAVERIK Assistant",
+    "AI Trading Bot"
+  ],
+  "founder_override_roles": [
+    "Founder",
+    "Owner",
+    "Admin"
+  ]
+}
